@@ -1,1 +1,1 @@
-# 539_f25_aria_lecture
+# SI 539 ARIA Lecture
